@@ -1,0 +1,170 @@
+# ============================================================================
+# Terraform .gitignore
+# Self-Learning Agent Infrastructure
+# ============================================================================
+
+# ── Terraform ───────────────────────────────────────────────────────────────
+# Local .terraform directories
+**/.terraform/*
+.terraform/
+
+# Terraform state files - CRITICAL: Never commit these (contain sensitive data)
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Terraform variable files (may contain sensitive data)
+*.tfvars
+*.tfvars.json
+.terraformrc
+terraform.rc
+
+# Override files (local configuration)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# NOTE: .terraform.lock.hcl should be committed to ensure consistent provider versions
+# Only ignore it if you have a specific reason not to commit it
+
+# ── Python ──────────────────────────────────────────────────────────────────
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# ── AWS Credentials ─────────────────────────────────────────────────────────
+# Never commit AWS credentials!
+.aws/
+credentials
+*.pem
+*.key
+*.crt
+*.p12
+
+# ── IDE / Editor ────────────────────────────────────────────────────────────
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ── Operating System ────────────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ── Claude Code ─────────────────────────────────────────────────────────────
+.claude/
+.claude.json
+
+# ── Logs ────────────────────────────────────────────────────────────────────
+*.log
+logs/
+*.out
+
+# ── Lambda Build Artifacts ──────────────────────────────────────────────────
+*.zip
+.build/
+modules/lambda/.build/
+
+# ── Temporary Files ─────────────────────────────────────────────────────────
+*.tmp
+*.temp
+.tmp/
+tmp/
+
+# ── Local Testing / Development ─────────────────────────────────────────────
+# Local test outputs
+test_output/
+test_results/
+
+# Local configuration
+.env
+.env.local
+.env.*.local
+
+# ── Documentation ───────────────────────────────────────────────────────────
+# Only ignore generated docs, not source markdown
+# docs/_build/
+
+# ── Backup Files ────────────────────────────────────────────────────────────
+*.bak
+*.backup
+*~
+
+# ── Security ────────────────────────────────────────────────────────────────
+# Never commit secrets!
+secrets/
+*.secret
+.secrets
